@@ -33,7 +33,10 @@ The project includes the **CIFAR-10 dataset** in the `data/cifar-10-batches-py/`
 
 ## Installation
 
-1. Clone or download this repository
+1. Clone or download this repository:
+```bash
+git clone <repository_url>
+```
 2. Install required packages:
 ```bash
 pip install opencv-python numpy matplotlib
@@ -41,25 +44,26 @@ pip install opencv-python numpy matplotlib
 
 ## Usage
 
-Open and run the Jupyter notebook:
-```bash
-jupyter notebook coding_excercise.ipynb
-```
+To run the project, follow these steps:
 
-The notebook contains the following workflow:
-1. Import necessary libraries (OpenCV, NumPy, Matplotlib)
-2. Read and convert images to grayscale
-3. Calculate and visualize grayscale histograms
-4. Extract RGB channels separately
-5. Generate individual color channel histograms
-6. Display comparative visualizations
+1. Open the Jupyter notebook:
+```bash
+jupyter notebook project1.ipynb
+```
+2. Follow the workflow in the notebook:
+   - Import necessary libraries (OpenCV, NumPy, Matplotlib)
+   - Read and convert images to grayscale
+   - Calculate and visualize grayscale histograms
+   - Extract RGB channels separately
+   - Generate individual color channel histograms
+   - Display comparative visualizations
 
 ## File Structure
 
 ```
 Computer_Vision/
 ├── README.md                    # This file
-├── coding_excercise.ipynb       # Main Jupyter notebook
+├── project1.ipynb               # Main Jupyter notebook
 └── data/
     └── cifar-10-batches-py/     # CIFAR-10 dataset
         ├── batches.meta
@@ -83,9 +87,22 @@ Computer_Vision/
 - Histogram visualization supports both linear and logarithmic scales
 - The project demonstrates both OpenCV and NumPy approaches to histogram calculation
 
+## Future Work
+
+- Implement advanced image processing techniques such as edge detection and filtering.
+- Extend the project to include deep learning models for image classification.
+- Add support for additional datasets.
+
+## Contributing
+
+Contributions are welcome! To contribute:
+1. Fork the repository.
+2. Create a new branch for your feature or bug fix.
+3. Submit a pull request with a clear description of your changes.
+
 ## Author
 
-Created as a computer vision coding exercise
+Created as a computer vision coding exercise.
 
 ---
 
